@@ -1,5 +1,15 @@
 [
   {
+    "run_id": "f5d16c5e",
+    "started_at": "2026-12-05T09:50:14.100205+00:00",
+    "completed_at": null,
+    "status": "running",
+    "duration_seconds": 0,
+    "modules_completed": [],
+    "tasks_ok": 0,
+    "tasks_total": 17
+  },
+  {
     "run_id": "8456f482",
     "started_at": "2026-12-04T02:35:37.829999+00:00",
     "completed_at": null,
